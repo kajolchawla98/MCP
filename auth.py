@@ -42,5 +42,9 @@ def get_creds():
         if not is_deployed:
             with open("token.json", "w") as token:
                 token.write(creds.to_json())
-                
+
     return creds
+
+if __name__ == "__main__":
+    creds = get_creds()
+    print("Authentication successful! token.json has been created.")
